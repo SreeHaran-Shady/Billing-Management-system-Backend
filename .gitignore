@@ -1,0 +1,20 @@
+# Maven build output
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Sensitive — never commit real credentials
+application-local.properties
+
+# OS
+.DS_Store
+Thumbs.db
